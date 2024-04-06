@@ -15,7 +15,7 @@ Affiliation:
 
 Welcome to the [South-Asian-Wild-boar-and-pig](https://github.com/JianhaiChen/South-Asian-Wild-boar-and-pig) wiki!
 
-At 10 years ago (2014), I proposed the project of "The genomic profile for South Asian wild boar and domestic pigs' and got supports from my supervisor (Dr. Shuhong Zhao). Then I received great academic input from Dr. Jianlin Han and all other coauthors. In 2024, this project has almost complete. We found the 'Out of South Asia' migration for global wild boar populations, which is different from the long-acknowledged origination history for wild boar [1,2]. 
+In 2014, I launched the project "The Genomic Profile for South Asian Wild Boar and Domestic Pigs," with the support of my supervisor, Dr. Shuhong Zhao. This work was further enriched by the academic contributions from Dr. Jianlin Han and all other coauthors. Now, in 2024, as we approach the completion of this decade-long project, our research has unveiled a 'Out of South Asia' migration pattern for global wild boar populations. This discovery presents a significant shift from the widely accepted historical narrative of wild boar origins [1,2]. 
 
 Current title of our Manuscript: 'Out of South Aisa' migration of global wild boar: distinctive genomic profile of wild boar and domestic pig populations in South Asia
 
