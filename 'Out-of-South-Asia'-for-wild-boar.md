@@ -27,4 +27,10 @@ The dataset is here:https://zenodo.org/records/10529160
 1. Rothschild, Max Frederick, and Anatoly Ruvinsky, eds. The genetics of the pig. CABI, 2011
 2. Larson G, Dobney K, Albarella U, Fang M, Matisoo-Smith E, Robins J, Lowden S, Finlayson H, Brand T, Willerslev E, Rowley-Conwy P, Andersson L, Cooper A. Worldwide phylogeography of wild boar reveals multiple centers of pig domestication. Science. 2005 Mar 11;307(5715):1618-21. doi: 10.1126/science.1106927. PMID: 15761152.
 
+------
+2026 UPDATE:
+https://www.science.org/doi/10.1126/science.adq7553
+
+
+
 
